@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+    <script src="aceleracion.js"></script>
+    <script src="velocidad.js"></script>
+  </head>
+  <body> 
+    <a-scene>
+     
+        <a-entity geometry="primitive: box"
+        velocidad__1="vector: 2 0 0"
+        velocidad__2="vector: 0 2 0"
+        material="color:red"
+        ></a-entity>
+        
+        <a-entity geometry="primitive: box" aceleracion__1="vector: 1 0 0"
+        aceleracion__2="vector: 0 1 0"
+        material="color:black"></a-entity>
+
+      <a-sky material="color:aquamarine"> </a-sky>
+
+      <a-camera position="0 5 10"></a-camera>
+     
+      </a-entity>
+    </a-scene>
+  </body>
+</html>
